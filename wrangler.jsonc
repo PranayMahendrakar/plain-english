@@ -1,0 +1,25 @@
+﻿{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "plain-english",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-03-10",
+  "compatibility_flags": ["nodejs_compat"],
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["PlainEnglish"]
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "MCP_OBJECT",
+        "class_name": "PlainEnglish"
+      }
+    ]
+  },
+  "observability": {
+    "enabled": true
+  }
+}
+
