@@ -1,0 +1,5 @@
+﻿{
+  "name": "plain-english",
+  "mcpUrl": "https://plain-english.mahendrakarpranay.workers.dev/mcp",
+  "tools": ["decode"]
+}
